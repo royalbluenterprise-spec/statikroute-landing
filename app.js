@@ -1,7 +1,7 @@
 // ====== CONFIG ======
 // For Phase 2 (local build), we don't need a working webhook.
 // For later publishing: replace with your real public endpoint.
-const WEBHOOK_URL = ""; // e.g. "https://YOURDOMAIN.com/webhook/adt-new-lead" (Phase 3)
+const WEBHOOK_URL = "https://n8n.statikroute.com/webhook/adt-new-lead";
 
 // ====== Modal wiring ======
 const $ = (sel) => document.querySelector(sel);
