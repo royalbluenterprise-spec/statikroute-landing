@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">ADT Command Panel Placeholder</title>
+  <desc id="desc">Illustrated placeholder for an ADT Command panel.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1a2c" />
+      <stop offset="100%" stop-color="#2e7bff" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="36" fill="url(#bg)" />
+  <rect x="150" y="85" width="340" height="220" rx="22" fill="#d7e6ff" />
+  <rect x="180" y="115" width="280" height="160" rx="14" fill="#11213b" />
+  <circle cx="220" cy="150" r="12" fill="#1ed47c" />
+  <rect x="250" y="142" width="160" height="16" rx="8" fill="#eaf2ff" opacity="0.7" />
+  <rect x="205" y="190" width="120" height="56" rx="12" fill="#2e7bff" />
+  <rect x="340" y="190" width="100" height="56" rx="12" fill="#1ed47c" />
+  <text x="320" y="360" text-anchor="middle" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="28" font-weight="700">ADT Command Panel</text>
+</svg>
